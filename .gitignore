@@ -1,0 +1,8 @@
+*.pyc
+.venv/
+venv/
+tarot_full.json
+*.db
+.vscode/
+.idea/
+playwright/.cache/
